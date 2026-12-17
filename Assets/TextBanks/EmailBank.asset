@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3383b35164db8f34f9cd087aae92cf32, type: 3}
+  m_Name: EmailBank
+  m_EditorClassIdentifier: Assembly-CSharp::EmailBank
+  senders:
+  - sender: Sally@HRAdmin.Dst.co
+    emails:
+    - subject: Onblarding
+      body: 'Greatings New Employee
+
+
+        Welcome to the company. I hope your
+        excited to be here etc.
+
+
+        Kind Reguards'
+      scheduledYear: 2000
+      scheduledMonth: 1
+      scheduledDay: 1
+      scheduledHour: 9
+      scheduledMinute: 0
+      sender: 
+      read: 0
+  - sender: Geff@Manager.Dst.co
+    emails:
+    - subject: Work!
+      body: 'Hi Review Team
+
+
+        I have noticed some of you need reminding that
+        the stretching break time has to be below an average of 3 minuites. This
+        means anyting more then a 2:59 average will result in a wage deduction.
+
+
+        Stay
+        Tabbing
+
+        Geff'
+      scheduledYear: 2000
+      scheduledMonth: 1
+      scheduledDay: 1
+      scheduledHour: 9
+      scheduledMinute: 0
+      sender: 
+      read: 0
+  - sender: Shorty@Shortcuts.Dst.co
+    emails:
+    - subject: 
+      body: 
+      scheduledYear: 2000
+      scheduledMonth: 1
+      scheduledDay: 1
+      scheduledHour: 9
+      scheduledMinute: 0
+      sender: 
+      read: 0

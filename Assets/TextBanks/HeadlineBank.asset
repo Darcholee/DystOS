@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab581fd04228bc645b442b1c047fac51, type: 3}
+  m_Name: HeadlineBank
+  m_EditorClassIdentifier: Assembly-CSharp::HeadlineBank
+  themes:
+  - name: Agriculture
+    headlines:
+    - Though Times May Be Tough Our Farmers Are Making The Best Of It
+    - Global Drought Affects Us Least
+    - Roll Up Your Sleeves And Pitch In
+    - Next Years Crops Will Show Natural Immunity To Blight

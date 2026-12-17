@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: ed00f638fa03f9a42b405191438393b8
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 6
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Minecraft Standard
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 0c6aaa8504fe1634f920150df98607e8, type: 3}
+  - {fileID: 12800000, guid: fbf44b30ec7ae72488c229214509679b, type: 3}
+  - {fileID: 12800000, guid: 3cc7ced185404ee43b2f96ca3c3dc876, type: 3}
+  customCharacters: 
+  fontRenderingMode: 1
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
